@@ -52,12 +52,12 @@ public class Address
     }
     public string ReturnAddress()
     {
-        string _address = $"{_streetAddress} {_city}, {_stateOrProvince} {_country}";
-        return _address;
+        string address = $"{_streetAddress}, {_city}, {_stateOrProvince}, {_country}";
+        return address;
     }
     public void DisplayAddress()
     {
-        Console.WriteLine($"{_streetAddress} {_city}, {_stateOrProvince} {_country}"); 
+        Console.WriteLine(ReturnAddress()); 
     }
 
 }

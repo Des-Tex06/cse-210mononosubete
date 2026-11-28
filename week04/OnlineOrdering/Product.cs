@@ -1,10 +1,15 @@
 public class Product
 {
     private string _productName;
-    private string _productID;
+    private string _productId;
     private int _price;
     private int _quantity;
 
+    public Product(string productName, string productId)
+    {
+        _productName = productName;
+        _productId = productId;
+    }
     public string GetProductName()
     {
         return _productName;
@@ -13,13 +18,13 @@ public class Product
     {
         _productName = productName;
     }
-    public string GetProductID()
+    public string GetProductId()
     {
-        return _productID;
+        return _productId;
     }
-    public void SetProductID(string productID)
+    public void SetProductId(string productId)
     {
-        _productID = productID;
+        _productId = productId;
     }
 
     public int GetPrice()
@@ -50,6 +55,7 @@ public class Product
 
     public void DisplayProduct()
     {
-        Console.WriteLine(_productName, _productID);
+        Console.WriteLine($"Product: {_productName}");
+        Console.WriteLine($"ID: {_productId}");
     }
 }

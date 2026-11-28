@@ -3,8 +3,7 @@ using System.Net.Sockets;
 public class Customer
 {
     private string _customerName;
-    Address _address;
-    Address ReturnAddressInUSA;
+    private Address _address;
 
     public string GetCustomerName()
     {
@@ -14,24 +13,25 @@ public class Customer
     {
         _customerName = customerName;
     }
-    public Customer(string customerName)
+    public Customer(string customerName, Address address)
     {
         _customerName = customerName;
+        _address = address;
     }
     public void DisplayCustomer()
     {
         Console.WriteLine($"Customer: {_customerName}");
-        Console.WriteLine($"Address: {_address}");
+        Console.WriteLine($"Address: {_address.ReturnAddress()}");
     }
     public void ReturnLiveinUSA()
     {
-        if (_address == ReturnAddressInUSA)
-        {
-            Console.WriteLine("Lives in USA");
-        }
-        else
-        {
-            Console.WriteLine("Does not live in USA");
-        }
+        //if (_address == ReturnAddressInUSA)
+        //{
+        //    Console.WriteLine("Lives in USA");
+        //}
+        //else
+        //{
+        //    Console.WriteLine("Does not live in USA");
+        //}
     }
 }
