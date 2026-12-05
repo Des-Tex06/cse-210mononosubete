@@ -1,5 +1,7 @@
 using System;
-
+//One thing I used as an enhancement was including a message telling the user 
+// that they are returning to the main menu each time they finish an activity. 
+// This same message also includes a spinner animation to prepare the user to return to the main menu.
 class Program
 {
     static void Main(string[] args)
