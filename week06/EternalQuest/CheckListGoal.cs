@@ -1,8 +1,8 @@
 public class CheckListGoal : Goal
 {
     private int _amountCompleted;
-    private int _target;
-    private int _bonus;
+    public int _target;
+    public int _bonus;
 
     public CheckListGoal(string name, string description, string points, int target, int bonus) : base(name, description, points)
     {
@@ -22,5 +22,7 @@ public class CheckListGoal : Goal
     }
     
     public override string GetStringRepresentation()
-    {}
+    {
+        return "";
+    }
 }
